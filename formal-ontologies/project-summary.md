@@ -1,7 +1,7 @@
 ---
 title: From Conceptualization to Ontology
 project: formal-ontologies
-date: 2027-01-01
+date: 2027-01-02
 tags:
   - zotero
   - literature-review
